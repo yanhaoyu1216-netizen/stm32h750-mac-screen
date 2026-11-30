@@ -1,0 +1,16 @@
+# Keil MDK-ARM build intermediates & user layout files
+Output/*.o
+Output/*.d
+Output/*.crf
+Output/*.lst
+Output/*.htm
+Output/*.map
+Output/*.dep
+Output/*.lnp
+Output/*.build_log.htm
+Output/*_backup.bin
+Projects/MDK-ARM/*.uvguix.*
+Projects/MDK-ARM/DebugConfig/
+JLinkLog.txt
+*.bak
+*.tmp
